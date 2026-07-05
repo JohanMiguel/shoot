@@ -1,0 +1,47 @@
+.manifesto {
+  border-top: 1px solid rgba(196, 165, 116, 0.12);
+}
+
+.manifesto__grid {
+  display: grid;
+  gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .manifesto__grid {
+    grid-template-columns: 1fr 1.2fr;
+    gap: var(--space-10);
+    align-items: start;
+  }
+}
+
+.manifesto__aside .section-title {
+  max-width: 16ch;
+}
+
+.manifesto__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  color: var(--color-text-inverse);
+  font-size: var(--font-size-sm);
+  line-height: 1.75;
+}
+
+.manifesto__lead {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+}
+
+.manifesto__quote {
+  font-family: var(--font-family-primary);
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-style: italic;
+  color: var(--color-accent-caramel-light);
+  line-height: 1.4;
+  padding-left: var(--space-5);
+  border-left: 2px solid var(--color-accent-caramel);
+  margin-block: var(--space-3);
+}

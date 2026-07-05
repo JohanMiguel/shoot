@@ -1,0 +1,102 @@
+.modules {
+  border-top: 1px solid rgba(196, 165, 116, 0.12);
+}
+
+.modules__grid {
+  display: grid;
+  gap: var(--space-6);
+  margin-top: var(--space-9);
+}
+
+@media (min-width: 768px) {
+  .modules__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-7);
+  }
+}
+
+.module-card {
+  padding: var(--space-7);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.02);
+  transition:
+    border-color var(--motion-normal) var(--motion-ease),
+    background var(--motion-normal) var(--motion-ease),
+    transform var(--motion-normal) var(--motion-ease);
+}
+
+.module-card:hover {
+  border-color: rgba(196, 165, 116, 0.3);
+  background: rgba(196, 165, 116, 0.04);
+  transform: translateY(-2px);
+}
+
+.module-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-5);
+  gap: var(--space-4);
+}
+
+.module-card__number {
+  font-family: var(--font-family-primary);
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 400;
+  color: rgba(196, 165, 116, 0.2);
+  line-height: 1;
+}
+
+.module-card__accent {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent-caramel);
+  text-align: right;
+}
+
+.module-card__title {
+  font-family: var(--font-family-primary);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 500;
+  margin-bottom: var(--space-3);
+}
+
+.module-card__tagline {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sm);
+  font-style: italic;
+  color: var(--color-accent-caramel-light);
+  margin-bottom: var(--space-5);
+}
+
+.module-card__desc {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-inverse);
+  line-height: 1.7;
+  margin-bottom: var(--space-6);
+}
+
+.module-card__features {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.module-card__features li {
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid rgba(196, 165, 116, 0.2);
+  color: var(--color-text-inverse);
+  transition:
+    border-color var(--motion-fast) var(--motion-ease),
+    color var(--motion-fast) var(--motion-ease);
+}
+
+.module-card:hover .module-card__features li {
+  border-color: rgba(196, 165, 116, 0.4);
+  color: var(--color-text-primary);
+}

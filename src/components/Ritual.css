@@ -1,0 +1,78 @@
+.ritual {
+  padding-block: clamp(100px, 15vw, 180px);
+  background: var(--color-surface-base);
+  border-block: 1px solid rgba(196, 165, 116, 0.12);
+}
+
+.ritual__inner {
+  text-align: center;
+  padding-inline: var(--space-6);
+}
+
+.ritual__label {
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--color-text-tertiary);
+  margin-bottom: var(--space-7);
+}
+
+.ritual__state {
+  font-family: var(--font-family-primary);
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 400ms var(--motion-ease),
+    transform 400ms var(--motion-ease);
+  min-height: 1.2em;
+}
+
+.ritual__state--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ritual__sub {
+  margin-top: var(--space-6);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sm);
+  font-style: italic;
+  color: var(--color-text-inverse);
+}
+
+.ritual__dots {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-8);
+}
+
+.ritual__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(196, 165, 116, 0.2);
+  transition: background var(--motion-normal) var(--motion-ease);
+}
+
+.ritual__dot--active {
+  background: var(--color-accent-caramel);
+  animation: dotPulse 1.4s ease-in-out infinite;
+}
+
+@keyframes dotPulse {
+  0%,
+  100% {
+    opacity: 0.5;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}

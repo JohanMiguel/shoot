@@ -1,0 +1,84 @@
+.vision {
+  background: linear-gradient(
+    180deg,
+    var(--color-surface-base) 0%,
+    #0d0b09 100%
+  );
+}
+
+.vision__grid {
+  display: grid;
+  gap: var(--space-8);
+  margin-bottom: var(--space-10);
+}
+
+@media (min-width: 768px) {
+  .vision__grid {
+    grid-template-columns: 1fr 1.3fr;
+    gap: var(--space-10);
+    align-items: start;
+  }
+}
+
+.vision__promise {
+  font-family: var(--font-family-primary);
+  font-size: clamp(1.125rem, 2vw, 1.375rem);
+  font-style: italic;
+  color: var(--color-accent-caramel-light);
+  line-height: 1.5;
+  margin-top: var(--space-6);
+  max-width: 32ch;
+}
+
+.vision__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.vision__list li {
+  display: flex;
+  gap: var(--space-5);
+  align-items: flex-start;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-inverse);
+  line-height: 1.6;
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.vision__list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.vision__step {
+  flex-shrink: 0;
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-md);
+  color: var(--color-accent-caramel);
+  opacity: 0.6;
+}
+
+.vision__pitch {
+  padding: var(--space-8);
+  border: 1px solid rgba(196, 165, 116, 0.2);
+  background: rgba(196, 165, 116, 0.03);
+}
+
+.vision__pitch-label {
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-accent-caramel);
+  margin-bottom: var(--space-5);
+}
+
+.vision__pitch-text {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-inverse);
+  line-height: 1.8;
+  max-width: 75ch;
+}
